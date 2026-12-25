@@ -1,8 +1,8 @@
 # Wordle Solver & Web Application
 
-A complete Wordle solver and web application project developed by **Rayavarapu Harshith**.
+A complete Wordle solver and web application project developed by **Srivalli**.
  ## Live Demo
-Try the live web dashboard here: **[Wordle Solver Web App](https://wordle-bot-and-webapp.onrender.com/)**
+Try the live web dashboard here: **[Wordle Solver Web App](https://dashboard.render.com/web/srv-dcnb0ftckfvc73dc0oag)**
 
 
 ## Project Structure
