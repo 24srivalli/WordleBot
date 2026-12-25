@@ -16,7 +16,7 @@ Try the live web dashboard here: **[Wordle Solver Web App](https://dashboard.ren
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/HARSHITH-RAYAVARAPU/wordle-bot-and-webapp.git
+   git clone https://github.com/24srivalli/WordleBot.git
    
    ```
 2. Navigate to `wordle_bot/` (Elixir) or `bot/` / `webapp/` (Python) to run the solver or web server.
