@@ -1,6 +1,10 @@
 # Wordle Solver & Web Application
 
-A complete Wordle solver and web application project developed by **Srivalli**.
+<<<<<<< HEAD
+GitHub version
+=======
+Your local version
+>>>>>>> Update project maintainer information
  ## Live Demo
 Try the live web dashboard here: **[Wordle Solver Web App](https://dashboard.render.com/web/srv-dcnb0ftckfvc73dc0oag)**
 
